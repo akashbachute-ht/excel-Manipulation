@@ -21,6 +21,7 @@ const Exceljs = require('exceljs');
     console.log('File updated successfully');
     console.log(`Name: ${updatedName}`);
     console.log(`Email: ${updatedEmail}`);
+    console.log('File read and updated successfully');
  }
 
  readfile();
